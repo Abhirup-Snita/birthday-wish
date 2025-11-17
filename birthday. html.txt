@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Snita!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif; /* Fallback for Bengali text */
+            text-align: center;
+            background: linear-gradient(to bottom, #87ceeb, #4682b4); /* Blue gradient */
+            color: #ffffff; /* White text for contrast */
+            padding: 50px;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        h1 {
+            color: #ffd700; /* Gold for the name */
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        .message {
+            font-size: 1.5em;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 20px auto;
+            white-space: pre-line; /* Preserves line breaks in the poem */
+        }
+        .signature {
+            font-size: 1.2em;
+            margin-top: 30px;
+            color: #e0ffff; /* Light blue for signature */
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+            .message {
+                font-size: 1.3em;
+                padding: 0 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy Birthday, Snita! 🎉</h1>
+    <div class="message">
+        আজকের এই নরম আলো<br>
+        তোর হাসিতেই জন্ম নিল,<br>
+        সময় যেন থেমে গিয়ে<br>
+        তোর নামটাই আবার বলল।<br><br>
+        Snita, তুই রোদ্দুরের মতো,<br>
+        মনখারাপে গরম ছোঁয়া—<br>
+        তোর হাতটা ধ’রে বলি,<br>
+        থাকবি পাশে… সারাজীবন আমার হয়ে। ✨💛
+    </div>
+    <div class="signature">From Abhi</div>
+</body>
+</html>
